@@ -4,7 +4,7 @@ title: "Beyond Research"
 
 [← Back to home](index.qmd){.back-link}
 
-Outside of research, I enjoy hiking, skiing, and tennis. Much of my free time is also spent walking my dog, Simba, who often joins me on the trail. I also love coffee and tea and know many good cafés in Edmonton, so feel free to ask for a recommendation if you visit.
+Outside of research, I enjoy hiking, skiing, and tennis. Much of my free time is also spent walking my dog, Simba, who often joins me on the trail. I also love coffee and tea and know many good cafés in Edmonton, so feel free to ask me for a recommendation.
 
 ![](images/simba-summit.jpg){.life-hero .lightbox fig-alt="Bin Tan and his dog Simba sitting on a mountain ridge, looking out over a valley with alpine lakes and a cloud-covered peak."}
 
