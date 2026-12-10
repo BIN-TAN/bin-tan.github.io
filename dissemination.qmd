@@ -61,12 +61,6 @@ This area examines what response times and log data captured in digital tests re
 - Bulut, O., Wongvorachan, T., Gorgun, G., & **Tan, B.** (2023). Rapid guessing in low-stakes assessments: Finding the optimal response time threshold with random search and genetic algorithm. *Algorithms, 16*(2), 89. [https://doi.org/10.3390/a16020089](https://doi.org/10.3390/a16020089)
 :::
 
-### Book Chapters
-
-::: {.pub-list}
-- Bulut, O., **Tan, B.**, Gorgun, G., Yildirim-Erbasli, S. N., & Shafaghat Ardabili, M. Conversations as evidence: A model-agnostic measurement framework for process data in human-AI assessment. <span class="status">In preparation</span>
-:::
-
 ### Conference Presentations
 
 ::: {.pub-list}
