@@ -69,7 +69,7 @@ This area applies psychometric and machine learning methods to international and
 :::
 
 ::: {.project}
-![](images/p-albertaed.svg){fig-alt="Illustration: a research brief with a bar chart"}
+![](images/alberta-education.png){fig-alt="Alberta Education logo"}
 
 **Research for Alberta Education.** As a research intern from 2022 to 2025, I analyzed international and pan-Canadian assessment and survey data and prepared more than ten research briefs and reports, including work on school climate, reading literacy, and student aspirations.
 :::
