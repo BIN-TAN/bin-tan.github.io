@@ -1,0 +1,375 @@
+/* Palette: deep green ground, crimson accent; one colour per research area */
+:root {
+  --navy: #0f3326;
+  --navy-2: #1d5a40;
+  --accent: #b0283c;
+  --ink: #1d2621;
+  --muted: #5a665f;
+  --line: #e2e6e3;
+  --tint: #f4f7f4;
+  --d1: #1e6b48;   /* AI-enhanced assessment design and development */
+  --d1-bg: #f5f7f5;
+  --d2: #1e6b48;   /* response processes and process data */
+  --d2-bg: #f5f7f5;
+  --d3: #1e6b48;   /* large-scale assessment and educational data science */
+  --d3-bg: #f5f7f5;
+}
+
+body {
+  font-size: 1.02rem;
+  line-height: 1.65;
+  color: var(--ink);
+}
+
+h1, h2, h3, h4 { color: var(--ink); }
+a { color: #1e6b48; }
+a:hover { color: var(--accent); }
+
+/* ---------- navbar & footer ---------- */
+.navbar {
+  background: var(--navy) !important;
+  box-shadow: 0 2px 12px rgba(15, 51, 38, 0.25);
+}
+.navbar .navbar-brand, .navbar .nav-link, .navbar .bi,
+.navbar .navbar-title, .navbar .aa-DetachedSearchButtonIcon { color: #e8f1fa !important; }
+.navbar .nav-link:hover, .navbar .nav-link.active { color: #9fe0bd !important; }
+
+.nav-footer {
+  background: var(--navy);
+  color: #bcd6c6;
+  border-top: none;
+}
+.nav-footer a { color: #9fe0bd; }
+
+/* ---------- page title band (inner pages) ---------- */
+#title-block-header {
+  margin-bottom: 1.6rem;
+}
+#title-block-header .title {
+  font-weight: 700;
+  border-bottom: 3px solid var(--accent);
+  display: inline-block;
+  padding-bottom: 0.2rem;
+}
+
+/* ---------- home hero ---------- */
+.hero {
+  display: flex;
+  gap: 2.2rem;
+  align-items: center;
+  margin: 1.2rem 0 2.4rem 0;
+  padding: 2.8rem 2.6rem;
+  border-radius: 18px;
+  color: #ffffff;
+  background:
+    linear-gradient(90deg, rgba(15, 51, 38, 0.92) 0%, rgba(15, 51, 38, 0.8) 50%, rgba(15, 51, 38, 0.35) 80%, rgba(15, 51, 38, 0.1) 100%),
+    url("images/hero-mural.jpg") center 22% / cover no-repeat;
+  box-shadow: 0 14px 36px rgba(15, 51, 38, 0.28);
+}
+.hero img {
+  width: 176px;
+  height: 176px;
+  border-radius: 50%;
+  object-fit: cover;
+  flex-shrink: 0;
+  border: 4px solid rgba(255, 255, 255, 0.85);
+  box-shadow: 0 0 0 8px rgba(159, 224, 189, 0.2);
+  background: #fff;
+}
+.hero .name, .hero .role { text-shadow: 0 1px 8px rgba(0, 0, 0, 0.45); }
+.hero .name {
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin: 0;
+  color: #ffffff;
+  line-height: 1.1;
+}
+.hero .role {
+  font-size: 1.05rem;
+  color: #cfe3d7;
+  margin: 0.4rem 0 0.9rem 0;
+}
+.hero .tagline {
+  font-size: 1.15rem;
+  font-weight: 600;
+  color: #9fe0bd;
+  margin: 0 0 1.1rem 0;
+}
+.hero-links { margin: 0; display: flex; flex-wrap: wrap; gap: 0.6rem; }
+.hero-links a {
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 0.92rem;
+  padding: 0.35rem 0.85rem;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.12);
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  white-space: nowrap;
+}
+.hero-links a:hover { background: rgba(255, 255, 255, 0.24); }
+
+/* ---------- section headings ---------- */
+h2 {
+  font-weight: 700;
+  padding-bottom: 0.3rem;
+}
+h2.d1, h3.d1, h2.d2, h3.d2, h2.d3, h3.d3 { color: var(--ink); }
+h2.d1, h2.d2, h2.d3, h3.d1, h3.d2, h3.d3 {
+  padding-left: 0.8rem;
+  border-left: 4px solid var(--d1);
+  border-bottom: none;
+}
+
+.focus {
+  border-left: 4px solid var(--accent);
+  padding: 0.6rem 1rem;
+  background: var(--tint);
+  margin: 1.5rem 0;
+}
+
+/* ---------- research-area cards ---------- */
+.cards {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.1rem;
+  margin: 0.6rem 0 1rem 0;
+}
+.direction-card {
+  display: block;
+  text-decoration: none !important;
+  color: var(--ink) !important;
+  border-radius: 14px;
+  padding: 1.3rem 1.3rem 1.2rem;
+  border: 1px solid var(--line);
+  background: #fff;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+.direction-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 24px rgba(15, 51, 38, 0.12);
+}
+.direction-card.d1 { --c: var(--d1); --bg: var(--d1-bg); }
+.direction-card.d2 { --c: var(--d2); --bg: var(--d2-bg); }
+.direction-card.d3 { --c: var(--d3); --bg: var(--d3-bg); }
+.direction-card .icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 12px;
+  background: var(--c);
+  color: #fff;
+  font-size: 1.3rem;
+  margin-bottom: 0.7rem;
+}
+.direction-card h4 {
+  margin: 0 0 0.4rem 0;
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: var(--ink);
+}
+.direction-card p {
+  font-size: 0.94rem;
+  margin: 0;
+  color: var(--muted);
+}
+
+/* ---------- funding line (research page) ---------- */
+.funding {
+  font-size: 0.9rem;
+  color: var(--muted);
+  margin: 0.4rem 0 2rem;
+}
+.funding p { margin: 0; }
+
+/* ---------- grant cards (funding page) ---------- */
+.grant {
+  border: 1px solid var(--line);
+  border-left: 5px solid var(--c, var(--accent));
+  border-radius: 12px;
+  padding: 1.1rem 1.4rem 0.6rem;
+  margin: 0 0 1.2rem;
+  background: #fff;
+}
+.grant.d1 { --c: var(--d1); }
+.grant.d3 { --c: var(--d3); }
+.grant .amount {
+  float: right;
+  font-size: 1.35rem;
+  font-weight: 700;
+  color: var(--c);
+  margin-left: 1rem;
+}
+.grant .gtitle { font-weight: 700; font-size: 1.05rem; margin: 0 0 0.3rem; }
+.grant .meta { color: var(--muted); font-size: 0.93rem; margin-bottom: 0.5rem; }
+.grant .meta p { margin: 0.1rem 0; }
+
+/* ---------- publications ---------- */
+.pills { margin: 0.8rem 0 1.6rem; display: flex; flex-wrap: wrap; gap: 0.5rem; }
+.pills p { display: flex; flex-wrap: wrap; gap: 0.5rem; margin: 0; }
+.pill {
+  text-decoration: none !important;
+  font-size: 0.88rem;
+  font-weight: 600;
+  padding: 0.35rem 0.9rem;
+  border-radius: 999px;
+  color: var(--ink) !important;
+  border: 1px solid var(--line);
+  background: #fff;
+}
+.pill:hover { border-color: var(--d1); }
+
+.status {
+  font-size: 0.8rem;
+  font-weight: 600;
+  background: #fff3d6;
+  color: #8a5a00;
+  border-radius: 4px;
+  padding: 0.05rem 0.45rem;
+  margin-left: 0.2rem;
+  white-space: nowrap;
+}
+.pub-list li { margin-bottom: 0.65rem; }
+
+/* ---------- teaching ---------- */
+.philosophy {
+  background: var(--tint);
+  border-radius: 14px;
+  padding: 1.2rem 1.5rem 0.4rem;
+  margin-bottom: 2rem;
+}
+.philosophy h3 { font-size: 1.05rem; color: var(--d1); margin-top: 0.6rem; }
+
+/* ---------- figures & buttons ---------- */
+.cba-figure, img.cba-figure {
+  width: 100%;
+  border-radius: 14px;
+  margin: 0.5rem 0 1rem 0;
+  box-shadow: 0 10px 28px rgba(15, 51, 38, 0.2);
+}
+.btn-outline-primary {
+  border-color: var(--d1);
+  color: var(--d1);
+}
+.btn-outline-primary:hover { background: var(--d1); border-color: var(--d1); color: #fff; }
+
+/* ---------- small screens ---------- */
+@media (max-width: 860px) {
+  .cards { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 640px) {
+  .hero {
+    flex-direction: column;
+    text-align: center;
+    padding: 1.8rem 1.2rem;
+    background:
+      linear-gradient(180deg, rgba(15, 51, 38, 0.88) 0%, rgba(15, 51, 38, 0.78) 100%),
+      url("images/hero-mural.jpg") center 32% / cover no-repeat;
+  }
+  .hero-links { justify-content: center; }
+  .hero .name, .hero .role { text-shadow: 0 1px 8px rgba(0, 0, 0, 0.45); }
+.hero .name { font-size: 2rem; }
+}
+
+
+
+.focus p { margin: 0; font-weight: 600; }
+
+
+/* ---------- project rows (research page) ---------- */
+.project {
+  display: grid;
+  grid-template-columns: 260px minmax(0, 1fr);
+  gap: 1.5rem;
+  align-items: start;
+  margin: 0 0 1.6rem;
+}
+.project > p:first-child { margin: 0; }
+.project img {
+  width: 100%;
+  height: auto;
+  border-radius: 14px;
+  display: block;
+}
+.project > p:last-child { margin: 0; }
+
+/* ---------- future directions ---------- */
+.wide-figure, img.wide-figure {
+  width: 100%;
+  border-radius: 16px;
+  margin: 0.4rem 0 1.4rem;
+  box-shadow: 0 12px 30px rgba(15, 51, 38, 0.22);
+}
+.stages {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+  margin-bottom: 1.4rem;
+}
+.stage {
+  border-radius: 14px;
+  padding: 1.1rem 1.3rem 0.3rem;
+  border: 1px solid var(--line);
+  background: #fff;
+}
+.stage h4 { color: var(--ink); font-size: 1.02rem; font-weight: 700; margin-top: 0; }
+.stage p { font-size: 0.95rem; }
+.stage.s1 { --sc: var(--d1); --sb: var(--d1-bg); }
+.stage.s2 { --sc: var(--d2); --sb: var(--d2-bg); }
+.stage.s3 { --sc: var(--d3); --sb: var(--d3-bg); }
+.stage.s4 { --sc: var(--d1); --sb: var(--d1-bg); }
+
+@media (max-width: 760px) {
+  .project { grid-template-columns: minmax(0, 1fr); gap: 0.8rem; }
+  .project img { max-width: 420px; }
+  .stages { grid-template-columns: minmax(0, 1fr); }
+}
+
+img.flow-figure { box-shadow: none; border: 1px solid var(--line); }
+
+/* ---------- one-page sections ---------- */
+#about, #research, #publications, #teaching, #grants, #education, #service { scroll-margin-top: 80px; }
+main h2 { margin-top: 2.6rem; }
+details.all-pubs {
+  margin: 1.4rem 0 1rem;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 0.7rem 1.2rem;
+  background: #fff;
+}
+details.all-pubs summary {
+  cursor: pointer;
+  font-weight: 700;
+  color: var(--d1);
+}
+details.all-pubs[open] summary { margin-bottom: 0.6rem; }
+details.all-pubs h4 { font-size: 1rem; font-weight: 700; margin-top: 1rem; }
+
+.navbar .nav-link { white-space: nowrap; padding-left: 0.55rem !important; padding-right: 0.55rem !important; font-size: 0.95rem; }
+.navbar-brand, .navbar-title { white-space: nowrap; }
+
+/* ---------- projects and selected publications within an area ---------- */
+.project { grid-template-columns: 200px minmax(0, 1fr); margin: 1.2rem 0; }
+.selected {
+  border-left: 3px solid var(--line);
+  padding: 0.2rem 0 0.2rem 1.1rem;
+  margin: 1.2rem 0 2.2rem;
+  font-size: 0.94rem;
+}
+.selected p { margin-bottom: 0.4rem; }
+.selected li { margin-bottom: 0.45rem; }
+main h3.d1 { margin-top: 2.2rem; }
+
+.project { grid-template-columns: 210px minmax(0, 1fr); align-items: center; }
+.project img { aspect-ratio: 1 / 1; object-fit: cover; border: 1px solid var(--line); }
+@media (max-width: 760px) { .project { grid-template-columns: minmax(0, 1fr); } .project img { max-width: 300px; } }
+
+/* ---------- no top bar ---------- */
+.back-link { font-size: 0.92rem; text-decoration: none; }
+.hero { margin-top: 2rem; }
+#about, #research, #publications, #teaching, #grants, #education, #service { scroll-margin-top: 16px; }
+
+.intro { font-size: 1.08rem; line-height: 1.7; margin: 0.4rem 0 1rem; }
+
+.pub-list a { overflow-wrap: anywhere; word-break: break-word; }
