@@ -381,3 +381,7 @@ main h3.d1 { margin-top: 2.2rem; }
 .life-gallery img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; border-radius: 10px; }
 @media (max-width: 600px) { .life-gallery { grid-template-columns: 1fr 1fr; } }
 .beyond-line { margin-top: 2.5rem; padding-top: 1.25rem; border-top: 1px solid #e3e8e5; }
+.life-pair { display: grid; grid-template-columns: 1fr 1fr; gap: 0.75rem; margin-bottom: 0.75rem; }
+.life-pair p { margin: 0; }
+.life-pair img { width: 100%; aspect-ratio: 3 / 2; object-fit: cover; border-radius: 10px; }
+@media (max-width: 600px) { .life-pair { grid-template-columns: 1fr; } }
