@@ -13,11 +13,3 @@ Outside of research, I enjoy hiking, skiing, and tennis. I also spend time walki
 
 ![](images/simba-sunset.jpg){.lightbox group="simba" fig-alt="Bin Tan and Simba sitting on a mountain ridge at sunset."}
 :::
-
-::: {.life-gallery}
-![](images/simba-snow.jpg){.lightbox group="simba" fig-alt="Simba, a black curly-coated dog, sitting in the snow in a rocky canyon."}
-
-![](images/simba-fetch.jpg){.lightbox group="simba" fig-alt="Simba wearing a red cap and red jersey, carrying a ball on a grassy field."}
-
-![](images/simba-portrait.jpg){.lightbox group="simba" fig-alt="Close-up of Simba with his tongue out on a sunny day."}
-:::
