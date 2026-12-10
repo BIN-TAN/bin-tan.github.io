@@ -4,7 +4,7 @@ title: "Research Dissemination"
 
 [← Back to home](index.qmd){.back-link}
 
-Publications, presentations, and research briefs are grouped by research area. An up-to-date list is on [Google Scholar](https://scholar.google.com/citations?user=GOjgvnUAAAAJ&hl=en).
+Publications, presentations, and research briefs are grouped by research area. An up-to-date list of publications is on [Google Scholar](https://scholar.google.com/citations?user=GOjgvnUAAAAJ&hl=en).
 
 ## Technology-Enhanced Assessment Design and Development {#design .d1}
 
