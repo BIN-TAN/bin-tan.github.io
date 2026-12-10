@@ -19,7 +19,7 @@ pagetitle: "Bin Tan"
 ```
 
 ::: {.intro}
-I am a PhD student in Measurement, Evaluation, and Data Science at the University of Alberta, supervised by [Dr. Okan Bulut](https://www.okanbulut.com/). My research uses artificial intelligence to advance educational assessment practices. I also collaborate beyond academia: as a research intern with Alberta Education, I analyzed large-scale assessment data for the ministry's research branch, and I have co-developed and validated measurement instruments with researchers in the Faculty of Medicine & Dentistry and Alberta Health Services.
+I am a PhD student in Measurement, Evaluation, and Data Science at the University of Alberta, supervised by [Dr. Okan Bulut](https://www.okanbulut.com/), and I expect to complete my degree in 2027. My research uses artificial intelligence to advance educational assessment practices. I also collaborate beyond academia: as a research intern with Alberta Education, I analyzed large-scale assessment data for the ministry's research branch, and I have co-developed and validated measurement instruments with researchers in the Faculty of Medicine & Dentistry and Alberta Health Services. I welcome collaborations on technology-enhanced assessment and process data.
 :::
 
 ## Research {#research}
@@ -44,7 +44,7 @@ This area covers how AI can advance assessment practices, including assessment d
 
 ### Response Processes and Process Data {.d1}
 
-This area examines what response times and log data captured in digital tests reveal about test-taking processes, such as examinees' engagement and solution strategies.
+This area examines how examinees approach and respond to assessment tasks, including their engagement and solution strategies. I study these response processes with response times and log data captured in digital tests, as well as with think-aloud protocols, interviews, and focus groups.
 
 ::: {.project}
 ![](images/p-rt.svg){fig-alt="Illustration: a response time distribution with a rapid-guessing peak and a solution-behavior peak, separated by a response time threshold"}
@@ -154,7 +154,7 @@ PSYC 210 Introduction to Data Analysis in Psychology · Fall 2020
 
 ## Education {#education}
 
-**Ph.D., Measurement, Evaluation, and Data Science**, University of Alberta (in progress)\
+**Ph.D., Measurement, Evaluation, and Data Science**, University of Alberta (expected 2027)\
 **M.Ed., Measurement, Evaluation, and Data Science**, University of Alberta, 2023\
 Supervisor for both degrees: [Dr. Okan Bulut](https://www.okanbulut.com/) · [Bulut Research Group](https://www.okanbulut.com/lab/)
 
