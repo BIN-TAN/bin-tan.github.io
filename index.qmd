@@ -170,5 +170,5 @@ Honours thesis supervisor: Dr. Rachel Fouladi · [Measurement and Modelling Lab]
 **Journal reviewer (including):** *Applied Psychological Measurement*; *Assessing Writing*; *Behavior Research Methods*; *Computers in Human Behavior*; *Education and Information Technologies*; *Journal of Applied Testing Technology*; *Large-scale Assessments in Education*; *Studies in Educational Evaluation*
 
 ::: {.beyond-line}
-Outside of research, I enjoy hiking, skiing, tennis, and walking my dog, Simba. [A few photos →](beyond-research.qmd)
+Outside of research, I enjoy skiing, tennis, and hiking in the mountains with my dog, Simba. [A few photos →](beyond-research.qmd)
 :::
