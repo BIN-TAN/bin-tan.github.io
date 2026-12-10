@@ -75,7 +75,7 @@ This area applies psychometric and machine learning methods to international and
 :::
 
 ::: {.project}
-![](images/p-lsa.svg){fig-alt="Large-scale assessments used in this work: PISA, TIMSS, PIRLS, PIAAC, and TALIS"}
+![](images/lsa-flags.jpg){fig-alt="Flags of many countries pinned on a map, representing international large-scale assessments"}
 
 **Machine learning with large-scale assessment data.** I apply machine learning and psychometric methods to large-scale assessment data to identify the student, teacher, and school factors most strongly related to learning outcomes, and to compare how well different methods perform for this purpose.
 :::
