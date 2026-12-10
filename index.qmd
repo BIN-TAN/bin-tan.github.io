@@ -168,3 +168,7 @@ Honours thesis supervisor: Dr. Rachel Fouladi · [Measurement and Modelling Lab]
 **Conference reviewer:** Canadian Society for the Study of Education (CSSE); National Council on Measurement in Education (NCME)
 
 **Journal reviewer (including):** *Applied Psychological Measurement*; *Assessing Writing*; *Behavior Research Methods*; *Computers in Human Behavior*; *Education and Information Technologies*; *Journal of Applied Testing Technology*; *Large-scale Assessments in Education*; *Studies in Educational Evaluation*
+
+::: {.beyond-line}
+Outside of research, I enjoy hiking, skiing, tennis, and walking my dog, Simba. [A few photos →](beyond-research.qmd)
+:::
