@@ -39,7 +39,7 @@ This area covers how AI can advance assessment practices, including assessment d
 ::: {.project}
 ![](images/p-aig.svg){fig-alt="Illustration: an item template passes through a language model to produce new items"}
 
-**AI for automatic item generation and evaluation.** I study how large language models can best be used to generate items and feedback and to estimate item characteristics, such as difficulty and response time, from item text.
+**AI for automatic item generation and evaluation.** I study how large language models can best be used to generate items and feedback and to predict item characteristics, such as difficulty and response time, from item text.
 :::
 
 ### Response Processes and Process Data {.d1}
@@ -94,6 +94,8 @@ Selected publications in each research area are listed below.
 - **Tan, B.**, & Bulut, O. (in press). Retaining the value of multiple-choice and constructed-response items in the age of generative artificial intelligence. In J. H. McMillan (Ed.), *Handbook of Research on Classroom Assessment* (2nd ed.). Sage.
 - **Tan, B.**, Armoush, N., Mazzullo, E., Bulut, O., & Gierl, M. (2025). A review of automatic item generation techniques leveraging large language models. *International Journal of Assessment Tools in Education, 12*(2), 317–340. [https://doi.org/10.21449/ijate.1602294](https://doi.org/10.21449/ijate.1602294)
 - **Tan, B.**, Jin, H.-Y., & Cutumisu, M. (2024). The applications of machine learning in computational thinking assessments: A scoping review. *Computer Science Education, 34*(2), 193–221. [https://doi.org/10.1080/08993408.2023.2245687](https://doi.org/10.1080/08993408.2023.2245687)
+- **Tan, B.**, Bulut, O., Gorgun, G., & Wongvorachan, T. (2023). Mining textual features of questions to predict the item parameters [Poster]. NCME Annual Meeting, Chicago, IL.
+- Naeim, M. Y., Bulut, O., & **Tan, B.** (2027). Predicting item nonresponse from item features using explainable machine learning. NCME Annual Meeting, Toronto, ON.
 - Bulut, O., **Tan, B.**, & Mazzullo, E. (2026). Applications of large language models in automatic item and feedback generation for early elementary education. In S. Papadakis (Ed.), *AI applications in preschool and primary education: Teaching with artificial intelligence*. Springer. [https://doi.org/10.1007/978-3-032-17190-0_12](https://doi.org/10.1007/978-3-032-17190-0_12)
 - Bulut, O., **Tan, B.**, & Yildirim-Erbasli, S. N. (2026). Does conversation-based assessment elicit higher-level thinking? Evidence from expert and LLM ratings. In *Artificial Intelligence in Education: AIED 2026* (Communications in Computer and Information Science, Vol. 3031). Springer. [https://doi.org/10.1007/978-3-032-29788-4_32](https://doi.org/10.1007/978-3-032-29788-4_32)
 - Bulut, O., **Tan, B.**, Mazzullo, E., & Walsh, C. (2026). The scoring paradox: Multi-agent architectures for unbiased feedback optimization. In *Proceedings of the Artificial Intelligence in Measurement and Education Conference (AIME-Con): Coordinated Session Papers* (pp. 274–283). [https://aclanthology.org/2026.aimecon-sessions.30/](https://aclanthology.org/2026.aimecon-sessions.30/)

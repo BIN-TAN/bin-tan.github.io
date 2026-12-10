@@ -43,6 +43,7 @@ This area covers how AI can advance assessment practices, including assessment d
 - **Tan, B.**, Bulut, O., Gorgun, G., & Wongvorachan, T. (2023). Mining textual features of questions to predict the item parameters [Poster]. NCME Annual Meeting, Chicago, IL.
 - **Tan, B.**, Attitalla, H., Wolber, K., Pan, Z., & Cutumisu, M. (2022). Machine learning methods in computational thinking assessments: A scoping review. Annual Meeting of the American Educational Research Association (AERA), San Diego, CA.
 - **Tan, B.**, & Fouladi, R. T. (2021). Empowering respondents in questionnaire evaluation: The development of a Checklist for Usability Evaluation of health-related quality of life Rating Scales (CUERS) [Poster; Honours thesis]. Western Psychological Association (WPA) Annual Convention, Virtual.
+- Naeim, M. Y., Bulut, O., & **Tan, B.** (2027). Predicting item nonresponse from item features using explainable machine learning. NCME Annual Meeting, Toronto, ON.
 - Bulut, O., Yildirim-Erbasli, S. N., & **Tan, B.** (2026). Comparing perceived cognitive demand across different item formats. In M. A. Lindner & D. Zapata-Rivera (Chairs), *Advancing conversation-based assessment with large language models*. NCME Annual Meeting, Los Angeles, CA.
 - Mazzullo, E., Bulut, O., Wongvorachan, T., & **Tan, B.** (2024). How can large language models revolutionize learning analytics? NCME Annual Meeting, Philadelphia, PA.
 - Pan, Z., **Tan, B.**, Wolber, K., Attitalla, H., & Cutumisu, M. (2022). Insights into computational thinking from think-aloud assessments: A systematic review. Canadian Society for the Study of Education (CSSE), Virtual.
@@ -66,7 +67,6 @@ This area examines what response times and log data captured in digital tests re
 ::: {.pub-list}
 - **Tan, B.**, Liu, X., & Bulut, O. (2026). Identifying predictive within-person and between-person response time patterns using n-grams for students' early quitting in TIMSS 2019. NCME Annual Meeting, Los Angeles, CA.
 - **Tan, B.**, Fouladi, R. T., Tang, M., Tran, T. T. T., Mahantheran, R., & Ou-Yang, Z. Y. (2020). Comparison of bilinguals' response patterns before and after excluding "difficult items" on Mandarin and English versions of CES-D [Poster]. WPA Annual Convention, Virtual.
-- Yousefpoori-Naeim, M., & **Tan, B.** (2027). Predicting item nonresponse from item features using explainable machine learning. NCME Annual Meeting, Toronto, ON.
 - Liu, X., Dong, Y., **Tan, B.**, Cui, Y., & Bulut, O. (2026). Detecting intuitive and deliberative thinking modes in PISA 2022 creative thinking assessment. NCME Annual Meeting, Los Angeles, CA.
 - Dong, Y., Liu, X., **Tan, B.**, & Cui, Y. (2026). Behavioral patterns in creative thinking: A latent profile analysis [Poster]. NCME Annual Meeting, Los Angeles, CA.
 - Gorgun, G., **Tan, B.**, Wongvorachan, T., & Bulut, O. (2023). Predicting item difficulty from students' response behaviors. NCME Annual Meeting, Chicago, IL.
