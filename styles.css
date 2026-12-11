@@ -386,3 +386,10 @@ main h3.d1 { margin-top: 2.2rem; }
 .life-pair img { width: 100%; aspect-ratio: 3 / 2; object-fit: cover; border-radius: 10px; }
 @media (max-width: 600px) { .life-pair { grid-template-columns: 1fr; } }
 .desc { color: #55665e; font-size: 0.94em; }
+
+/* mobile: centre project images */
+@media (max-width: 760px) {
+  .project > p:first-child { text-align: center; }
+  .project img { display: block; margin-left: auto; margin-right: auto; width: 100%; max-width: 320px; }
+  .project .quarto-figure, .project figure { margin-left: auto; margin-right: auto; text-align: center; }
+}
