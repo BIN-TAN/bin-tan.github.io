@@ -63,7 +63,7 @@ This area examines how examinees approach and respond to assessment tasks, inclu
 This area applies psychometric and machine learning methods to international and provincial assessment data. Large-scale assessments such as the Programme for International Student Assessment (PISA), the Trends in International Mathematics and Science Study (TIMSS), the Progress in International Reading Literacy Study (PIRLS), the Programme for the International Assessment of Adult Competencies (PIAAC), and the Teaching and Learning International Survey (TALIS) often collect data from hundreds of thousands of participants on hundreds to thousands of variables, and machine learning methods are well suited to data of this size and complexity.
 
 ::: {.project}
-![](images/p-aps.svg){fig-alt="Illustration: a latent profile plot with three profiles"}
+![](images/aps-profiles.png){.lightbox fig-alt="Stacked bar chart: share of adults in four adaptive problem-solving profiles (broadly low, near average, broadly high, very high) in Canada, Finland, Germany, Japan, Norway, and the United Kingdom"}
 
 **Adaptive problem-solving profiles of Canadian adults.** This Future Skills Centre project uses PIAAC Cycle 2 data to identify adaptive problem-solving profiles of Canadian adults and to inform responses to systemic barriers in the labour market. I lead the data analyses for the project team. [Project website](https://www.okanbulut.com/aps/team.html)
 :::
