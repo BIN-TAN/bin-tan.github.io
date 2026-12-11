@@ -53,7 +53,7 @@ This area examines how examinees approach and respond to assessment tasks, inclu
 :::
 
 ::: {.project}
-![](images/process-data.jpg){fig-alt="Illustration: a student works on a digital test; below, three examples of item-by-item response time sequences that show solution behavior, uncertainty, idling, and rapid guessing" .lightbox}
+![](images/process-data.jpg){fig-alt="Illustration: a laptop showing a test item with a timer; below, three examples of item-by-item response time sequences showing solution behavior, uncertainty, idling, and rapid guessing" .lightbox}
 
 **Linking process data to engagement and performance.** I study how patterns in process data relate to examinees' engagement and performance, including how these patterns can predict and explain outcomes such as test performance and early test quitting in low-stakes digital tests.
 :::
@@ -63,7 +63,7 @@ This area examines how examinees approach and respond to assessment tasks, inclu
 This area applies psychometric and machine learning methods to international and provincial assessment data. Large-scale assessments such as the Programme for International Student Assessment (PISA), the Trends in International Mathematics and Science Study (TIMSS), the Progress in International Reading Literacy Study (PIRLS), the Programme for the International Assessment of Adult Competencies (PIAAC), and the Teaching and Learning International Survey (TALIS) often collect data from hundreds of thousands of participants on hundreds to thousands of variables, and machine learning methods are well suited to data of this size and complexity.
 
 ::: {.project}
-![](images/aps-profiles.png){.lightbox fig-alt="Adaptive problem solving in Canada: share of Canadian adults in four APS profiles, and share of job postings requiring APS by job level (TEER 0 to 5)"}
+![](images/aps-profiles.png){.lightbox fig-alt="Donut chart: share of Canadian adults in four adaptive problem-solving profiles (PIAAC Cycle 2): broadly low 21.7%, near average 17.9%, broadly high 50.9%, very high 9.5%"}
 
 **Adaptive problem-solving profiles of Canadian adults.** This Future Skills Centre project uses PIAAC Cycle 2 data to identify adaptive problem-solving profiles of Canadian adults and to inform responses to systemic barriers in the labour market. I lead the data analyses for the project team. [Project website](https://www.okanbulut.com/aps/team.html)
 :::
