@@ -385,3 +385,4 @@ main h3.d1 { margin-top: 2.2rem; }
 .life-pair p { margin: 0; }
 .life-pair img { width: 100%; aspect-ratio: 3 / 2; object-fit: cover; border-radius: 10px; }
 @media (max-width: 600px) { .life-pair { grid-template-columns: 1fr; } }
+.desc { color: #55665e; font-size: 0.94em; }
