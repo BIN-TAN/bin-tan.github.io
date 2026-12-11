@@ -33,7 +33,7 @@ This area covers how AI can advance assessment practices, including assessment d
 ::: {.project}
 ![](images/cba-steps.png){fig-alt="Six steps of the conversational assessment: start the assessment; answer, explain, and rate confidence for every question; the system reviews the responses; tailored feedback; a tutoring chat; next steps." .lightbox}
 
-**Conversational assessment (dissertation project).** My dissertation develops and evaluates a conversational multiple-choice assessment system. The system collects both response outcomes, such as selected answers, explanations, and confidence ratings, and process data, such as response times and answer changes. Students then receive feedback tailored to their possible misconceptions and continue in a short tutoring chat. The system is being implemented in undergraduate courses with support from the Teaching and Learning Enhancement Fund at the University of Alberta and the Alberta Graduate Excellence Scholarship.
+**Conversational assessment.** My dissertation develops and evaluates a conversational multiple-choice assessment system. The system collects both response outcomes, such as selected answers, explanations, and confidence ratings, and process data, such as response times and answer changes. Students then receive feedback tailored to their possible misconceptions and continue in a short tutoring chat. The system is being implemented in undergraduate courses with support from the Teaching and Learning Enhancement Fund at the University of Alberta and the Alberta Graduate Excellence Scholarship.
 :::
 
 ::: {.project}
