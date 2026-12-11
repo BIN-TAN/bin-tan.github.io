@@ -115,7 +115,7 @@ Selected publications in each research area are listed below.
 ### Large-Scale Assessment and Educational Data Science {.d1}
 
 ::: {.pub-list}
-- **Tan, B.**, Sakyi, A., & Naeim, M. Y. (2025). Relationship between school climate and teacher satisfaction with work autonomy, work environment, and the teaching profession: Evidence from Alberta, Canada. *Teacher Development*. [https://doi.org/10.1080/13664530.2025.2602655](https://doi.org/10.1080/13664530.2025.2602655)
+- **Tan, B.**, Sakyi, A., & Naeim, M. Y. (2025). Relationship between school climate and teacher satisfaction with work autonomy, work environment, and teaching profession: Evidence from Alberta, Canada. *Teacher Development*. [https://doi.org/10.1080/13664530.2025.2602655](https://doi.org/10.1080/13664530.2025.2602655)
 - **Tan, B.**, Jin, H.-Y., & Cutumisu, M. (2025). Using machine learning algorithms to predict students' general self-efficacy in PISA 2018. *Journal of Applied Developmental Psychology, 99*, 101828. [https://doi.org/10.1016/j.appdev.2025.101828](https://doi.org/10.1016/j.appdev.2025.101828)
 - Bulut, O., **Tan, B.**, Mazzullo, E., & Syed, A. (2025). Benchmarking variants of recursive feature elimination: Insights from predictive tasks in education and healthcare. *Information, 16*(6), 476. [https://doi.org/10.3390/info16060476](https://doi.org/10.3390/info16060476)
 - Naeim, M. Y., Bulut, O., & **Tan, B.** (2023). Predicting reading comprehension performance based on student characteristics and item properties. *Studies in Educational Evaluation, 79*, 101309. [https://doi.org/10.1016/j.stueduc.2023.101309](https://doi.org/10.1016/j.stueduc.2023.101309)
