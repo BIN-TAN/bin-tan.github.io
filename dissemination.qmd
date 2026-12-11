@@ -4,22 +4,26 @@ title: "Research Dissemination"
 
 [← Back to home](index.qmd){.back-link}
 
-Publications, presentations, and research briefs are grouped by research area. An up-to-date list of publications is on [Google Scholar](https://scholar.google.com/citations?user=GOjgvnUAAAAJ&hl=en).
+Publications, presentations, and reports are listed by type, from newest to oldest. An up-to-date list of publications is on [Google Scholar](https://scholar.google.com/citations?user=GOjgvnUAAAAJ&hl=en).
 
-## Technology-Enhanced Assessment Design and Development {#design .d1}
-
-This area covers how AI can advance assessment practices, including assessment design, implementation, and administration.
-
-### Journal Articles
+## Journal Articles
 
 ::: {.pub-list}
+- **Tan, B.**, Liu, X., & Bulut, O. Predicting and explaining students' test quitting using response time patterns: A deep learning and n-gram approach. <span class="status">In revision</span>
+- **Tan, B.**, Bulut, O., Ho, C., & Burns, K. K. Validating a self-evaluation tool for monitoring transitions in care, health, function, and quality of life in persons with spinal cord injury: Reliability, validity, and utility. <span class="status">In revision</span>
 - **Tan, B.**, Armoush, N., Mazzullo, E., Bulut, O., & Gierl, M. (2025). A review of automatic item generation techniques leveraging large language models. *International Journal of Assessment Tools in Education, 12*(2), 317–340. [https://doi.org/10.21449/ijate.1602294](https://doi.org/10.21449/ijate.1602294)
-- **Tan, B.**, Jin, H.-Y., & Cutumisu, M. (2024). The applications of machine learning in computational thinking assessments: A scoping review. *Computer Science Education, 34*(2), 193–221. [https://doi.org/10.1080/08993408.2023.2245687](https://doi.org/10.1080/08993408.2023.2245687)
+- **Tan, B.**, & Bulut, O. (2025). The value of individual screen response time in predicting student test performance: Evidence from TIMSS 2019 Problem Solving and Inquiry Tasks. *Journal of Intelligence, 13*(7), 82. [https://doi.org/10.3390/jintelligence13070082](https://doi.org/10.3390/jintelligence13070082)
+- **Tan, B.**, Sakyi, A., & Naeim, M. Y. (2025). Relationship between school climate and teacher satisfaction with work autonomy, work environment, and the teaching profession: Evidence from Alberta, Canada. *Teacher Development*. [https://doi.org/10.1080/13664530.2025.2602655](https://doi.org/10.1080/13664530.2025.2602655)
+- **Tan, B.**, Jin, H.-Y., & Cutumisu, M. (2025). Using machine learning algorithms to predict students' general self-efficacy in PISA 2018. *Journal of Applied Developmental Psychology, 99*, 101828. [https://doi.org/10.1016/j.appdev.2025.101828](https://doi.org/10.1016/j.appdev.2025.101828)
 - Chen, G. Y., **Tan, B.**, Liu, Y., Tracey, T., & Lapinski, S. (2025). Bibliometric review: Application of natural language processing in psychological fields over the past 30 years. *Basic and Applied Social Psychology, 47*(2), 105–119. [https://doi.org/10.1080/01973533.2024.2433720](https://doi.org/10.1080/01973533.2024.2433720)
+- Bulut, O., **Tan, B.**, Mazzullo, E., & Syed, A. (2025). Benchmarking variants of recursive feature elimination: Insights from predictive tasks in education and healthcare. *Information, 16*(6), 476. [https://doi.org/10.3390/info16060476](https://doi.org/10.3390/info16060476)
+- **Tan, B.**, Jin, H.-Y., & Cutumisu, M. (2024). The applications of machine learning in computational thinking assessments: A scoping review. *Computer Science Education, 34*(2), 193–221. [https://doi.org/10.1080/08993408.2023.2245687](https://doi.org/10.1080/08993408.2023.2245687)
 - Bulut, O., Beiting-Parrish, M., Casabianca, J. M., Slater, S. C., Jiao, H., Song, D., Ormerod, C., Fabiyi, D. G., Ivan, R., Walsh, C., Rios, O., Wilson, J., Yildirim-Erbasli, S. N., Wongvorachan, T., Liu, J. X., **Tan, B.**, & Morilova, P. (2024). The rise of artificial intelligence in educational measurement: Opportunities and ethical challenges. *Chinese/English Journal of Educational Measurement and Evaluation, 5*(3), 3. [https://doi.org/10.59863/MIQL7785](https://doi.org/10.59863/MIQL7785)
+- Bulut, O., Wongvorachan, T., Gorgun, G., & **Tan, B.** (2023). Rapid guessing in low-stakes assessments: Finding the optimal response time threshold with random search and genetic algorithm. *Algorithms, 16*(2), 89. [https://doi.org/10.3390/a16020089](https://doi.org/10.3390/a16020089)
+- Naeim, M. Y., Bulut, O., & **Tan, B.** (2023). Predicting reading comprehension performance based on student characteristics and item properties. *Studies in Educational Evaluation, 79*, 101309. [https://doi.org/10.1016/j.stueduc.2023.101309](https://doi.org/10.1016/j.stueduc.2023.101309)
 :::
 
-### Book Chapters
+## Book Chapters
 
 ::: {.pub-list}
 - **Tan, B.**, & Bulut, O. (in press). Retaining the value of multiple-choice and constructed-response items in the age of generative artificial intelligence. In J. H. McMillan (Ed.), *Handbook of Research on Classroom Assessment* (2nd ed.). Sage.
@@ -27,103 +31,48 @@ This area covers how AI can advance assessment practices, including assessment d
 - Gorgun, G., Bulut, O., & **Tan, B.** (2025). Designing classroom assessments with generative AI: A teacher-in-the-loop framework. In S. Papadakis (Ed.), *Teaching with artificial intelligence: A guide for primary and elementary educators*. Routledge. [https://doi.org/10.4324/9781003685241-14](https://doi.org/10.4324/9781003685241-14)
 :::
 
-### Conference Proceedings
+## Conference Proceedings
 
 ::: {.pub-list}
 - Bulut, O., **Tan, B.**, & Yildirim-Erbasli, S. N. (2026). Does conversation-based assessment elicit higher-level thinking? Evidence from expert and LLM ratings. In *Artificial Intelligence in Education: AIED 2026* (Communications in Computer and Information Science, Vol. 3031). Springer. [https://doi.org/10.1007/978-3-032-29788-4_32](https://doi.org/10.1007/978-3-032-29788-4_32)
 - Bulut, O., **Tan, B.**, Mazzullo, E., & Walsh, C. (2026). The scoring paradox: Multi-agent architectures for unbiased feedback optimization. In *Proceedings of the Artificial Intelligence in Measurement and Education Conference (AIME-Con): Coordinated Session Papers* (pp. 274–283). [https://aclanthology.org/2026.aimecon-sessions.30/](https://aclanthology.org/2026.aimecon-sessions.30/)
 - Bulut, O., Gorgun, G., & **Tan, B.** (2024). Item difficulty and response time prediction with large language models: An empirical analysis of USMLE items. In *Proceedings of the 19th Workshop on Innovative Use of NLP for Building Educational Applications (BEA 2024)* (pp. 522–527). Association for Computational Linguistics. [https://aclanthology.org/2024.bea-1.44](https://aclanthology.org/2024.bea-1.44)
 - Bulut, O., Gorgun, G., **Tan, B.**, Wongvorachan, T., Yildirim-Erbasli, S. N., & Clelland, A. (2023). Self-regulated learning through online formative assessments: The effects of assessment frequency and participation on student performance. In *Proceedings of the 17th International Conference of the Learning Sciences (ICLS 2023)*. [https://doi.org/10.22318/icls2023.866245](https://doi.org/10.22318/icls2023.866245)
-:::
-
-### Conference Presentations
-
-::: {.pub-list}
-- **Tan, B.**, Armoush, N., Bulut, O., Mazzullo, E., & Gierl, M. (2024). Leveraging pre-trained large language models for automatic item generation: A scoping review. NCME Annual Meeting, Philadelphia, PA.
-- **Tan, B.**, Bulut, O., Gorgun, G., & Wongvorachan, T. (2023). Mining textual features of questions to predict the item parameters [Poster]. NCME Annual Meeting, Chicago, IL.
-- **Tan, B.**, Attitalla, H., Wolber, K., Pan, Z., & Cutumisu, M. (2022). Machine learning methods in computational thinking assessments: A scoping review. Annual Meeting of the American Educational Research Association (AERA), San Diego, CA.
-- **Tan, B.**, & Fouladi, R. T. (2021). Empowering respondents in questionnaire evaluation: The development of a Checklist for Usability Evaluation of health-related quality of life Rating Scales (CUERS) [Poster; Honours thesis]. Western Psychological Association (WPA) Annual Convention, Virtual.
-- Naeim, M. Y., Bulut, O., & **Tan, B.** (2027). Predicting item nonresponse from item features using explainable machine learning. NCME Annual Meeting, Toronto, ON.
-- Bulut, O., Yildirim-Erbasli, S. N., & **Tan, B.** (2026). Comparing perceived cognitive demand across different item formats. In M. A. Lindner & D. Zapata-Rivera (Chairs), *Advancing conversation-based assessment with large language models*. NCME Annual Meeting, Los Angeles, CA.
-- Mazzullo, E., Bulut, O., Wongvorachan, T., & **Tan, B.** (2024). How can large language models revolutionize learning analytics? NCME Annual Meeting, Philadelphia, PA.
-- Pan, Z., **Tan, B.**, Wolber, K., Attitalla, H., & Cutumisu, M. (2022). Insights into computational thinking from think-aloud assessments: A systematic review. Canadian Society for the Study of Education (CSSE), Virtual.
-- Liu, Y., Zhang, C., Chen, G., Laricheva, M., **Tan, B.**, Young, R., & Carenini, G. (2020). Exploration on analyzing counseling conversations using natural language processing. A Meeting of Methodologies, Virtual.
-:::
-
-## Response Processes and Process Data {#process .d1}
-
-This area examines what response times and log data captured in digital tests reveal about test-taking processes, such as examinees' engagement and solution strategies.
-
-### Journal Articles
-
-::: {.pub-list}
-- **Tan, B.**, Liu, X., & Bulut, O. Predicting and explaining students' test quitting using response time patterns: A deep learning and n-gram approach. <span class="status">In revision</span>
-- **Tan, B.**, & Bulut, O. (2025). The value of individual screen response time in predicting student test performance: Evidence from TIMSS 2019 Problem Solving and Inquiry Tasks. *Journal of Intelligence, 13*(7), 82. [https://doi.org/10.3390/jintelligence13070082](https://doi.org/10.3390/jintelligence13070082)
-- Bulut, O., Wongvorachan, T., Gorgun, G., & **Tan, B.** (2023). Rapid guessing in low-stakes assessments: Finding the optimal response time threshold with random search and genetic algorithm. *Algorithms, 16*(2), 89. [https://doi.org/10.3390/a16020089](https://doi.org/10.3390/a16020089)
-:::
-
-### Conference Presentations
-
-::: {.pub-list}
-- **Tan, B.**, Liu, X., & Bulut, O. (2026). Identifying predictive within-person and between-person response time patterns using n-grams for students' early quitting in TIMSS 2019. NCME Annual Meeting, Los Angeles, CA.
-- **Tan, B.**, Fouladi, R. T., Tang, M., Tran, T. T. T., Mahantheran, R., & Ou-Yang, Z. Y. (2020). Comparison of bilinguals' response patterns before and after excluding "difficult items" on Mandarin and English versions of CES-D [Poster]. WPA Annual Convention, Virtual.
-- Liu, X., Dong, Y., **Tan, B.**, Cui, Y., & Bulut, O. (2026). Detecting intuitive and deliberative thinking modes in PISA 2022 creative thinking assessment. NCME Annual Meeting, Los Angeles, CA.
-- Dong, Y., Liu, X., **Tan, B.**, & Cui, Y. (2026). Behavioral patterns in creative thinking: A latent profile analysis [Poster]. NCME Annual Meeting, Los Angeles, CA.
-- Gorgun, G., **Tan, B.**, Wongvorachan, T., & Bulut, O. (2023). Predicting item difficulty from students' response behaviors. NCME Annual Meeting, Chicago, IL.
-- Bulut, O., Yildirim-Erbasli, S. N., He, S., **Tan, B.**, & Gao, Y. (2023). Adaptive item recommendation using process data and examinee background characteristics. In Q. He & O. Bulut (Chairs), *Empowering process data for data-informed decision-making in measurement*. NCME Annual Meeting, Chicago, IL.
-- Hong, D., **Tan, B.**, Tran, T. T. T., Mahantheran, R., Fouladi, R. T., & Tang, M. (2021). Thematic coding as a qualitative analysis to assess within-language and between-languages response shifts in Mandarin and English versions of CES-D [Poster]. WPA Annual Convention, Virtual.
-- Tang, M., Fouladi, R. T., **Tan, B.**, Tran, T. T. T., Mahantheran, R., & Hong, D. (2021). Mixed-methods study: Comparison of bilinguals' understanding of three negative-affect items in English and Mandarin versions of CES-D [Poster]. WPA Annual Convention, Virtual.
-:::
-
-### Research Briefs
-
-::: {.pub-list}
-- **Tan, B.**, & Sakyi, A. (2023). *Low test scores do not equal low achievement: Compromised validity due to rapid guessing* [Research brief]. Alberta Education.
-:::
-
-## Large-Scale Assessment and Educational Data Science {#lsa .d1}
-
-This area applies psychometric and machine learning methods to international and provincial assessment data, such as PISA, TIMSS, PIRLS, PIAAC, and TALIS, to inform educational policy and practice.
-
-### Journal Articles
-
-::: {.pub-list}
-- **Tan, B.**, Sakyi, A., & Naeim, M. Y. (2025). Relationship between school climate and teacher satisfaction with work autonomy, work environment, and the teaching profession: Evidence from Alberta, Canada. *Teacher Development*. [https://doi.org/10.1080/13664530.2025.2602655](https://doi.org/10.1080/13664530.2025.2602655)
-- **Tan, B.**, Jin, H.-Y., & Cutumisu, M. (2025). Using machine learning algorithms to predict students' general self-efficacy in PISA 2018. *Journal of Applied Developmental Psychology, 99*, 101828. [https://doi.org/10.1016/j.appdev.2025.101828](https://doi.org/10.1016/j.appdev.2025.101828)
-- Bulut, O., **Tan, B.**, Mazzullo, E., & Syed, A. (2025). Benchmarking variants of recursive feature elimination: Insights from predictive tasks in education and healthcare. *Information, 16*(6), 476. [https://doi.org/10.3390/info16060476](https://doi.org/10.3390/info16060476)
-- Naeim, M. Y., Bulut, O., & **Tan, B.** (2023). Predicting reading comprehension performance based on student characteristics and item properties. *Studies in Educational Evaluation, 79*, 101309. [https://doi.org/10.1016/j.stueduc.2023.101309](https://doi.org/10.1016/j.stueduc.2023.101309)
-:::
-
-### Conference Proceedings
-
-::: {.pub-list}
 - **Tan, B.**, & Cutumisu, M. (2022). Employing tree-based algorithms to predict students' self-efficacy in PISA 2018. In *Proceedings of the 15th International Conference on Educational Data Mining (EDM 2022)* (pp. 634–639). [https://doi.org/10.5281/zenodo.6852970](https://doi.org/10.5281/zenodo.6852970)
 :::
 
-### Conference Presentations
+## Conference Presentations
 
 ::: {.pub-list}
+- Naeim, M. Y., Bulut, O., & **Tan, B.** (2027). Predicting item nonresponse from item features using explainable machine learning. NCME Annual Meeting, Toronto, ON.
+- **Tan, B.**, Liu, X., & Bulut, O. (2026). Identifying predictive within-person and between-person response time patterns using n-grams for students' early quitting in TIMSS 2019. NCME Annual Meeting, Los Angeles, CA.
+- Bulut, O., Yildirim-Erbasli, S. N., & **Tan, B.** (2026). Comparing perceived cognitive demand across different item formats. In M. A. Lindner & D. Zapata-Rivera (Chairs), *Advancing conversation-based assessment with large language models*. NCME Annual Meeting, Los Angeles, CA.
+- Liu, X., Dong, Y., **Tan, B.**, Cui, Y., & Bulut, O. (2026). Detecting intuitive and deliberative thinking modes in PISA 2022 creative thinking assessment. NCME Annual Meeting, Los Angeles, CA.
+- Dong, Y., Liu, X., **Tan, B.**, & Cui, Y. (2026). Behavioral patterns in creative thinking: A latent profile analysis [Poster]. NCME Annual Meeting, Los Angeles, CA.
+- **Tan, B.**, Armoush, N., Bulut, O., Mazzullo, E., & Gierl, M. (2024). Leveraging pre-trained large language models for automatic item generation: A scoping review. NCME Annual Meeting, Philadelphia, PA.
+- Mazzullo, E., Bulut, O., Wongvorachan, T., & **Tan, B.** (2024). How can large language models revolutionize learning analytics? NCME Annual Meeting, Philadelphia, PA.
+- **Tan, B.**, Bulut, O., Gorgun, G., & Wongvorachan, T. (2023). Mining textual features of questions to predict the item parameters [Poster]. NCME Annual Meeting, Chicago, IL.
 - **Tan, B.**, Sakyi, A., & Jin, H.-Y. (2023). How is school climate related to teacher job satisfaction in Alberta, Canada? CSSE Annual Conference, Toronto, ON.
+- Gorgun, G., **Tan, B.**, Wongvorachan, T., & Bulut, O. (2023). Predicting item difficulty from students' response behaviors. NCME Annual Meeting, Chicago, IL.
+- Bulut, O., Yildirim-Erbasli, S. N., He, S., **Tan, B.**, & Gao, Y. (2023). Adaptive item recommendation using process data and examinee background characteristics. In Q. He & O. Bulut (Chairs), *Empowering process data for data-informed decision-making in measurement*. NCME Annual Meeting, Chicago, IL.
+- **Tan, B.**, Attitalla, H., Wolber, K., Pan, Z., & Cutumisu, M. (2022). Machine learning methods in computational thinking assessments: A scoping review. Annual Meeting of the American Educational Research Association (AERA), San Diego, CA.
+- Pan, Z., **Tan, B.**, Wolber, K., Attitalla, H., & Cutumisu, M. (2022). Insights into computational thinking from think-aloud assessments: A systematic review. Canadian Society for the Study of Education (CSSE), Virtual.
+- **Tan, B.**, & Fouladi, R. T. (2021). Empowering respondents in questionnaire evaluation: The development of a Checklist for Usability Evaluation of health-related quality of life Rating Scales (CUERS) [Poster; Honours thesis]. Western Psychological Association (WPA) Annual Convention, Virtual.
+- Hong, D., **Tan, B.**, Tran, T. T. T., Mahantheran, R., Fouladi, R. T., & Tang, M. (2021). Thematic coding as a qualitative analysis to assess within-language and between-languages response shifts in Mandarin and English versions of CES-D [Poster]. WPA Annual Convention, Virtual.
+- Tang, M., Fouladi, R. T., **Tan, B.**, Tran, T. T. T., Mahantheran, R., & Hong, D. (2021). Mixed-methods study: Comparison of bilinguals' understanding of three negative-affect items in English and Mandarin versions of CES-D [Poster]. WPA Annual Convention, Virtual.
+- **Tan, B.**, Fouladi, R. T., Tang, M., Tran, T. T. T., Mahantheran, R., & Ou-Yang, Z. Y. (2020). Comparison of bilinguals' response patterns before and after excluding "difficult items" on Mandarin and English versions of CES-D [Poster]. WPA Annual Convention, Virtual.
+- Liu, Y., Zhang, C., Chen, G., Laricheva, M., **Tan, B.**, Young, R., & Carenini, G. (2020). Exploration on analyzing counseling conversations using natural language processing. A Meeting of Methodologies, Virtual.
 :::
 
-### Research Briefs and Project Website
+## Reports and Research Briefs
 
 ::: {.pub-list}
+- Bulut, O., Mazzullo, E., **Tan, B.**, Liu, X., McGee, A., & Marchand, J. (2026). *Identifying adaptive problem-solving profiles to mitigate systemic barriers in Canada's labour market* [Project website]. Future Skills Centre. [https://www.okanbulut.com/aps/team.html](https://www.okanbulut.com/aps/team.html)
 - **Tan, B.**, & Sakyi, A. (2024). *The prevalence and correlates of smoking and vaping behaviors among Canadian high school students* [Research brief]. Alberta Education.
 - **Tan, B.**, & Sakyi, A. (2024). *Educational and career aspirations of Alberta students: Findings from PISA 2022* [Research brief]. Alberta Education.
+- **Tan, B.**, & Sakyi, A. (2023). *Low test scores do not equal low achievement: Compromised validity due to rapid guessing* [Research brief]. Alberta Education.
 - **Tan, B.**, Marmureanu, C., & Sakyi, A. (2023). *Examining reading literacy in the early grades: An overview of Alberta results from PIRLS 2021* [Research brief]. Alberta Education.
 - **Tan, B.**, & Sakyi, A. (2023). *Psychometric network analyses: Insights from international studies* [Research brief]. Alberta Education.
 - **Tan, B.**, & Sakyi, A. (2022). *How is school climate related to teacher job satisfaction in Alberta?* [Research brief]. Alberta Education.
 - **Tan, B.**, & Sakyi, A. (2022). *What drives Alberta Grade 4 students' mathematics success?* [Research brief]. Alberta Education.
-- Bulut, O., Mazzullo, E., **Tan, B.**, Liu, X., McGee, A., & Marchand, J. (2026). *Identifying adaptive problem-solving profiles to mitigate systemic barriers in Canada's labour market* [Project website]. Future Skills Centre. [https://www.okanbulut.com/aps/team.html](https://www.okanbulut.com/aps/team.html)
-:::
-
-## Interdisciplinary Collaborations {#other .d1}
-
-This section includes measurement work with researchers in other fields.
-
-### Journal Articles
-
-::: {.pub-list}
-- **Tan, B.**, Bulut, O., Ho, C., & Burns, K. K. Validating a self-evaluation tool for monitoring transitions in care, health, function, and quality of life in persons with spinal cord injury: Reliability, validity, and utility. <span class="status">In revision</span>
 :::
