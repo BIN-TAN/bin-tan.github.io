@@ -123,6 +123,19 @@ Selected publications in each research area are listed below.
 
 A full list of publications, presentations, and research briefs is available on the [Research Dissemination](dissemination.qmd) page.
 
+## Grants and Awards {#grants}
+
+**Research grants**
+
+- Future Skills Centre (2026). *Identifying adaptive problem-solving profiles to mitigate systemic barriers in Canada's labour market.* Co-applicant, grant writer, and data analyst. PI: O. Bulut. \$88,480.
+- Teaching and Learning Enhancement Fund (TLEF), University of Alberta (2026). *Development of a conversation-based multiple-choice assessment system for diagnosing misconceptions and supporting higher-order thinking.* Co-applicant and grant writer. PI: O. Bulut. \$14,690.
+
+**Scholarships and awards**
+
+- Alberta Graduate Excellence Scholarship · 2023, 2024, 2025, 2026
+- University of Alberta Graduate Recruitment Scholarship · 2021, 2023
+- Graduate travel awards · 2022, 2024
+
 ## Teaching Experience {#teaching}
 
 **Principal Instructor**, University of Alberta\
@@ -139,19 +152,6 @@ EDPY 302 Learning and Development in Childhood · Fall 2021
 **Teaching Assistant**, Simon Fraser University\
 PSYC 210 Introduction to Data Analysis in Psychology · Fall 2020\
 [Led weekly lab sessions, prepared interactive slides and practice questions, and graded assignments.]{.desc}
-
-## Grants and Awards {#grants}
-
-**Research grants**
-
-- Future Skills Centre (2026). *Identifying adaptive problem-solving profiles to mitigate systemic barriers in Canada's labour market.* Co-applicant, grant writer, and data analyst. PI: O. Bulut. \$88,480.
-- Teaching and Learning Enhancement Fund (TLEF), University of Alberta (2026). *Development of a conversation-based multiple-choice assessment system for diagnosing misconceptions and supporting higher-order thinking.* Co-applicant and grant writer. PI: O. Bulut. \$14,690.
-
-**Scholarships and awards**
-
-- Alberta Graduate Excellence Scholarship · 2023, 2024, 2025, 2026
-- University of Alberta Graduate Recruitment Scholarship · 2021, 2023
-- Graduate travel awards · 2022, 2024
 
 ## Education {#education}
 
