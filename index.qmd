@@ -82,7 +82,7 @@ This area applies psychometric and machine learning methods to international and
 
 ### Future Directions {#future-directions .d1}
 
-Building on this work, my long-term goal is to give students, teachers, schools, and education systems the best possible assessment practices and tools. As artificial intelligence changes how students learn and how assessments are built and delivered, I plan to develop innovative assessment formats, such as technology-enhanced and AI-integrated assessments, that capture complex skills like problem solving and reasoning. I will study how examinees engage with these formats, adapt or develop measurement frameworks that fit the richer evidence they produce, and build validity arguments for their intended uses. I also want to articulate why assessment remains valuable in an AI-rich educational landscape, so that new assessments continue to support learning, teaching, and educational decisions.
+Building on my existing work, my long-term goal is to give students, teachers, schools, and education systems the best possible assessment practices and tools. As artificial intelligence changes how students learn and how assessments are built and delivered, I plan to develop innovative assessment formats, such as technology-enhanced and AI-integrated assessments, that capture complex skills like problem solving and reasoning. I will study how examinees engage with these formats, adapt or develop measurement frameworks that fit the richer evidence they produce, and build validity arguments for their intended uses. I also want to articulate why assessment remains valuable in an AI-rich educational landscape, so that new assessments continue to support learning, teaching, and educational decisions.
 
 ## Publications {#publications}
 
